@@ -1,19 +1,19 @@
-<h1>👋About me</h1>
-Hell0..! I'm Nayana M T, I'm a passionate Information Science and Engineering student who loves exploring technology, solving real-world problems, and transforming innovative ideas into meaningful software solutions.
-<br>
-I believe technology is not just about writing code; it's about creating solutions that make people's lives easier. I'm constantly learning, experimenting, building projects, and improving my technical skills. 
-<br>
-★👩‍🎓Currently pursuing my Information Science and Engineering at UVCE. 
+<h1>👋About me</h1> <br>
+Hell0..! I'm Nayana M T, I'm a passionate Information Science and Engineering student who loves exploring technology, solving real-world problems, and transforming innovative ideas into meaningful software solutions. <br>
+
+I believe technology is not just about writing code; it's about creating solutions that make people's lives easier. I'm constantly learning, experimenting, building projects, and improving my technical skills. <br>
+
+★👩‍🎓Currently pursuing my Information Science and Engineering at UVCE. <br>
 ★🔭 I’m currently working on:Building AI-Powered applications with Machine Learning and Full Stack Developer Projects 
-     Hostel Smart DNS Firewall Project-Building a smart DNS filtering system to block advertisements and trackers. 
+     Hostel Smart DNS Firewall Project-Building a smart DNS filtering system to block advertisements and trackers. <br>
 ★🤝 I’m looking to collaborate on: AI/ML projects, Full Stack Development , Open source , Hackathon projects and Startup
-  ideas 
-★🧠I’m looking for help with: AI/ML Model Advanced Integration , System Design and Open Source Contributions.
-★🌱I'm Currently Learning:Generative AI , Advanced AIML, Emerging AI Technologies.
-★💬Ask me About: Web Development, AI projects, ML projects, Hackathons.
-★💡Passionate about innovation, Problem Solving, and Building Technology for social impact.
+  ideas <br>
+★🧠I’m looking for help with: AI/ML Model Advanced Integration , System Design and Open Source Contributions.<br>
+★🌱I'm Currently Learning:Generative AI , Advanced AIML, Emerging AI Technologies. <br>
+★💬Ask me About: Web Development, AI projects, ML projects, Hackathons.<br>
+★💡Passionate about innovation, Problem Solving, and Building Technology for social impact.<br>
 ★👨‍💻 All of my projects are available at: [https://github.com/nayanamt299-dot](https://github.com/nayanamt299-dot)
-★🌟Fun fact **I believe every problem has a solution, and every line of code is an opportunity to create something meaningful.**
+★🌟Fun fact:I believe every problem has a solution, and every line of code is an opportunity to create something meaningful.<br>
 
 ★📫 How to reach me: <br>
      **Email:nayanamt299@gmail.com , <br>
