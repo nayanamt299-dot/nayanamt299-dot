@@ -1,7 +1,7 @@
 <h1>👋About me</h1> <br>
-Hell0..! I'm Nayana M T, I'm a passionate Information Science and Engineering student who loves exploring technology, solving real-world problems, and transforming innovative ideas into meaningful software solutions. <br>
+<p>Hell0..! I'm Nayana M T, I'm a passionate Information Science and Engineering student who loves exploring technology, solving real-world problems, and transforming innovative ideas into meaningful software solutions.</p><br>
 
-I believe technology is not just about writing code; it's about creating solutions that make people's lives easier. I'm constantly learning, experimenting, building projects, and improving my technical skills. <br>
+<p>I believe technology is not just about writing code; it's about creating solutions that make people's lives easier. I'm constantly learning, experimenting, building projects, and improving my technical skills. </p><br>
 
 ★👩‍🎓Currently pursuing my Information Science and Engineering at UVCE. <br>
 ★🔭 I’m currently working on:Building AI-Powered applications with Machine Learning and Full Stack Developer Projects 
@@ -12,7 +12,7 @@ I believe technology is not just about writing code; it's about creating solutio
 ★🌱I'm Currently Learning:Generative AI , Advanced AIML, Emerging AI Technologies. <br>
 ★💬Ask me About: Web Development, AI projects, ML projects, Hackathons.<br>
 ★💡Passionate about innovation, Problem Solving, and Building Technology for social impact.<br>
-★👨‍💻 All of my projects are available at: [https://github.com/nayanamt299-dot](https://github.com/nayanamt299-dot)
+★👨‍💻 All of my projects are available at: [https://github.com/nayanamt299-dot](https://github.com/nayanamt299-dot)<br>
 ★🌟Fun fact:I believe every problem has a solution, and every line of code is an opportunity to create something meaningful.<br>
 
 ★📫 How to reach me: <br>
@@ -22,21 +22,21 @@ I believe technology is not just about writing code; it's about creating solutio
        
 <h3>🔥What Drives Me </h3><br>
 
-•🤖 AI-First Mindset — Exploring how intelligent technology can solve real-world problems.
-•💡 Builder's Mindset — Turning creative ideas into practical projects and meaningful products.
-•🌍 Social Impact — Building technology that makes a positive difference in people's lives.
-•🧩 Problem Solver — Breaking complex problems into smaller, understandable solutions.
-•🚀 Continuous Growth — Learning, experimenting, improving, and never stopping.
+•🤖<h6> AI-First Mindset — Exploring how intelligent technology can solve real-world problems.</h6><br>
+•💡<h6> Builder's Mindset — Turning creative ideas into practical projects and meaningful products.</h6><br>
+•🌍 <h6>Social Impact — Building technology that makes a positive difference in people's lives.</h6><br>
+•🧩 <h6>Problem Solver — Breaking complex problems into smaller, understandable solutions.</h6><br>
+•🚀 <h6>Continuous Growth — Learning, experimenting, improving, and never stopping.</h6><br>
 
-<h2 align="center">🩵 "Dream big, learn continuously, build fearlessly, and let your work create an impact." 🩵 </h2>
+<h2 align="center">🩵 "Dream big, learn continuously, build fearlessly, and let your work create an impact." 🩵 </h2><br>
 <h3 align="left">Connect with me:</h3>
 <p align="left">
 <a href="https://linkedin.com/in/https://www.linkedin.com/in/nayana-m-t-b3166338a" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="https://www.linkedin.com/in/nayana-m-t-b3166338a" height="30" width="40" /></a>
 <a href="https://fb.com/nayanathippeswamy19" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="nayanathippeswamy19" height="30" width="40" /></a>
 <a href="https://instagram.com/nayanathippeswamy19" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="nayanathippeswamy19" height="30" width="40" /></a>
-</p>
+</p><br><br><br>
 
 <h3 align="left">Languages and Tools:</h3>
 <p align="left"> <a href="https://developer.android.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/android/android-original-wordmark.svg" alt="android" width="40" height="40"/> </a> <a href="https://www.arduino.cc/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/arduino-1.svg" alt="arduino" width="40" height="40"/> </a> <a href="https://aws.amazon.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="40" height="40"/> </a> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://expressjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/> </a> <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.adobe.com/in/products/illustrator.html" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/adobe_illustrator/adobe_illustrator-icon.svg" alt="illustrator" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://kotlinlang.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/kotlinlang/kotlinlang-icon.svg" alt="kotlin" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nextjs.org/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="nextjs" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/> </a> <a href="https://www.php.net" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="php" width="40" height="40"/> </a> <a href="https://postman.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://reactnative.dev/" target="_blank" rel="noreferrer"> <img src="https://reactnative.dev/img/header_logo.svg" alt="reactnative" width="40" height="40"/> </a> <a href="https://www.tensorflow.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" alt="tensorflow" width="40" height="40"/> </a> </p>
-<i align="center" >"Code with purpose. Build with passion. Create with impact."</i>
+<i align="center" >"Code with purpose. Build with passion. Create with impact."</i><br>
 <i align="left">Nayana M T</i>
