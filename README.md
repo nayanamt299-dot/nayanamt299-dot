@@ -1,15 +1,20 @@
-<!-- ANIMATED HEADER -->
+
+  <!-- ANIMATED HEADER -->
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=220&section=header&text=Nayana%20M%20T&fontSize=55&fontColor=023020&animation=fadeIn&fontAlignY=35&desc=%F0%9F%92%BB%20Information%20Science%20Engineer%20%7C%20Exploring%20Intelligence%20%26%20Innovation&descAlignY=55&descSize=16" width="100%"/>
+  <img
+    src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=220&section=header&text=Nayana%20M%20T&fontSize=55&fontColor=023020&animation=fadeIn&fontAlignY=35&desc=Information%20Science%20and%20Engineering%20%7C%20Exploring%20AI%20and%20Innovation&descAlignY=55&descSize=16"
+    width="100%"
+    alt="Nayana M T Animated Header"
+  />
 </div>
 
 <!-- TYPING ANIMATION -->
 
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&duration=3000&pause=800&color=A78BFA&center=true&vCenter=true&width=950&height=100&lines=%F0%9F%91%8B+Hello%2C+World!+I'm+Nayana+M+T;%F0%9F%92%BB+Information+Science+%26+Engineering+Student;%F0%9F%A7%A0+Exploring+Artificial+Intelligence+%26+Machine+Learning;%F0%9F%93%8A+Turning+Data+into+Meaningful+Insights;%F0%9F%9A%80+Building+Innovative+Tech+Solutions;%F0%9F%92%A1+Learning+%7C+Creating+%7C+Innovating+%7C+Growing;%F0%9F%8C%90+Passionate+About+Technology+%26+Problem+Solving;%E2%9C%A8+Engineering+Ideas+That+Shape+Tomorrow" alt="Typing SVG"/>
-</div>
-
+  <img
+    src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&duration=3000&pause=800&color=A78BFA&center=true&vCenter=true&width=950&height=100&lines=Hello%2C+World!+I%27m+Nayana+M+T;Information+Science+and+Engineering+Student;Exploring+Artificial+Intelligence+and+Machine+Learning;Turning+Data+into+Meaningful+Insights;Building+Innovative+Technology+Solutions;Learning+Algorithms+and+Problem+Solving;Exploring+Data+Science+and+Emerging+Technologies;Innovating+Today+for+a+Smarter+Tomorrow"
+    alt="Nayana M T Typing Animation"/>
 <!-- ANIMATED DIVIDER -->
 
 <div align="center">
@@ -47,7 +52,7 @@
     />
     <img
       alt="Pac-Man Contribution Animation"
-      src="https://raw.githubusercontent.com/nayanamt-dot/nayanamt-dot/output/pacman-contribution-graph.svg"
+      src="https://raw.githubusercontent.com/nayanamt-dot/nayanamt-dot/output/pacman-contribution-graph.svg" width="100%"
     />
   </picture>
 </div>
