@@ -35,34 +35,6 @@
 
   <img src="https://img.shields.io/badge/OPEN%20TO-COLLABORATION-brightgreen?style=for-the-badge" alt="Open to Collab"/>
 </div>
-
-<br>
-
-<!-- PAC-MAN CONTRIBUTION GAME -->
-
-<div align="center">
-
-  <picture>
-    <source
-      media="(prefers-color-scheme: dark)"
-      srcset="https://raw.githubusercontent.com/nayanamt299-dot/nayanamt299-dot/output/pacman-contribution-graph-dark.svg"/>
-
-    <source
-      media="(prefers-color-scheme: light)"
-      srcset="https://raw.githubusercontent.com/nayanamt299-dot/nayanamt299-dot/output/pacman-contribution-graph.svg"/>
-
-    <img
-      src="https://raw.githubusercontent.com/nayanamt299-dot/nayanamt299-dot/output/pacman-contribution-graph.svg"
-      alt="Nayana's Pac-Man Contribution Game"
-      width="100%"
-    />
-
-  </picture>
-
-</div>
-
-<br>
-
 <br>
 <h1>👋About me </h1>
 <p>Hell0..! I'm Nayana M T, I'm a passionate Information Science and Engineering student who loves exploring technology, solving real-world problems, and transforming innovative ideas into meaningful software solutions.</p><br>
@@ -86,12 +58,12 @@
        GitHub : https://github.com/nayanamt299-dot <br>
        LinkedIn :https://www.linkedin.com/in/nayana-m-t-b3166338a**
        
-### 🔥What Drives Me 
-**•🤖 AI-First Mindset** — Exploring how intelligent technology can solve real-world problems.<br>
-**•💡 Builder's Mindset** — Turning creative ideas into practical projects and meaningful products.<br>
-**•🌍 Social Impact**— Building technology that makes a positive difference in people's lives.<br>
-**•🧩 Problem Solver**— Breaking complex problems into smaller, understandable solutions.<br>
-**•🚀Continuous Growth**— Learning, experimenting, improving, and never stopping.<br>
+<h2>🔥What Drives Me </h2>
+<p>•🤖 AI-First Mindset — Exploring how intelligent technology can solve real-world problems.</p><br>
+<p>•💡 Builder's Mindset — Turning creative ideas into practical projects and meaningful products.</p><br>
+<p>•🌍 Social Impact— Building technology that makes a positive difference in people's lives.</p><br>
+<p>•🧩 Problem Solver— Breaking complex problems into smaller, understandable solutions.</p><br>
+<p>•🚀Continuous Growth— Learning, experimenting, improving, and never stopping.</p><br>
 
 <h2 align="center">🩵 "Dream big, learn continuously, build fearlessly, and let your work create an impact." 🩵 </h2>
 <h3 align="left">Connect with me:</h3>
