@@ -38,27 +38,33 @@
 
 <br>
 
-<!-- PAC-MAN CONTRIBUTION ANIMATION -->
+<!-- PAC-MAN CONTRIBUTION GAME -->
 
 <div align="center">
+
   <picture>
     <source
       media="(prefers-color-scheme: dark)"
-      srcset="https://raw.githubusercontent.com/nayanamt-dot/nayanamt-dot/output/pacman-contribution-graph-dark.svg"
-    />
+      srcset="https://raw.githubusercontent.com/nayanamt299-dot/nayanamt299-dot/output/pacman-contribution-graph-dark.svg"/>
+
     <source
       media="(prefers-color-scheme: light)"
-      srcset="https://raw.githubusercontent.com/nayanamt-dot/nayanamt-dot/output/pacman-contribution-graph.svg"
-    />
+      srcset="https://raw.githubusercontent.com/nayanamt299-dot/nayanamt299-dot/output/pacman-contribution-graph.svg"/>
+
     <img
-      alt="Pac-Man Contribution Animation"
-      src="https://raw.githubusercontent.com/nayanamt-dot/nayanamt-dot/output/pacman-contribution-graph.svg" width="100%"
+      src="https://raw.githubusercontent.com/nayanamt299-dot/nayanamt299-dot/output/pacman-contribution-graph.svg"
+      alt="Nayana's Pac-Man Contribution Game"
+      width="100%"
     />
+
   </picture>
+
 </div>
 
 <br>
- <h1>👋About me </h1>
+
+<br>
+<h1>👋About me </h1>
 <p>Hell0..! I'm Nayana M T, I'm a passionate Information Science and Engineering student who loves exploring technology, solving real-world problems, and transforming innovative ideas into meaningful software solutions.</p><br>
 
 <p>I believe technology is not just about writing code; it's about creating solutions that make people's lives easier. I'm constantly learning, experimenting, building projects, and improving my technical skills. </p><br>
