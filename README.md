@@ -8,7 +8,7 @@
 <!-- ANIMATED HEADER -->
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=220&section=header&text=Jeevandeep%20K&fontSize=52&fontColor=023020&animation=fadeIn&fontAlignY=35&desc=%F0%9F%A4%96%20AI%20Engineer%20in%20Making%20%7C%20Building%20the%20Future%20with%20Intelligence&descAlignY=55&descSize=17"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=220&section=header&text=Nayana%20K&fontSize=52&fontColor=023020&animation=fadeIn&fontAlignY=35&desc=%F0%9F%A4%96%20AI%20Engineer%20in%20Making%20%7C%20Building%20the%20Future%20with%20Intelligence&descAlignY=55&descSize=17"/>
 </div>
 
 <!-- TYPING ANIMATION -->
@@ -23,10 +23,10 @@
 <!-- BADGES ROW -->
 
 <div align="center">
-  <img src="https://komarev.com/ghpvc/?username=Jeevandeep2&label=%F0%9F%91%80%20PROFILE%20VIEWS&color=8A2BE2&style=for-the-badge" alt="Profile Views"/>
+  <img src="https://komarev.com/ghpvc/?username=Nayana&label=%F0%9F%91%80%20PROFILE%20VIEWS&color=8A2BE2&style=for-the-badge" alt="Profile Views"/>
   &nbsp;
 
-  <img src="https://img.shields.io/github/followers/Jeevandeep2?label=%E2%8F%B3%20FOLLOWERS&style=for-the-badge&color=blueviolet" alt="Followers"/>
+  <img src="https://img.shields.io/github/followers/Nayana?label=%E2%8F%B3%20FOLLOWERS&style=for-the-badge&color=blueviolet" alt="Followers"/>
   &nbsp;
 
   <img src="https://img.shields.io/github/stars/Jeevandeep2?label=%E2%AD%90%20STARS&style=for-the-badge&color=yellow" alt="Stars"/>
@@ -36,44 +36,17 @@
 </div>
 
 <br>
+<!-- PAC-MAN CONTRIBUTION ANIMATION -->
 
-<!-- PACMAN ANIMATION -->
-
-name: Generate Arcade Games
-
-on:
-  schedule:
-    - cron: "0 0 * * *"
-  workflow_dispatch:
-  push:
-    branches:
-      - main
-
-jobs:
-  generate:
-    permissions:
-      contents: write
-
-    runs-on: ubuntu-latest
-    timeout-minutes: 20
-
-    steps:
-      - name: Generate Arcade Games
-        uses: abozanona/pacman-contribution-graph@main
-        with:
-          github_user_name: ${{ github.repository_owner }}
-          games: 'pacman,breakout,galaga'
-
-      - name: Push SVGs to Output Branch
-        uses: crazy-max/ghaction-github-pages@v3.1.0
-        with:
-          target_branch: output
-          build_dir: dist
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/abozanona/pacman-contribution-graph/main/output/pacman-contribution-graph-dark.svg"/>
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/abozanona/pacman-contribution-graph/main/output/pacman-contribution-graph.svg"/>
+    <img alt="Pac-Man contribution animation" src="https://raw.githubusercontent.com/abozanona/pacman-contribution-graph/main/output/pacman-contribution-graph.svg"/>
+  </picture>
+</div>
 
 <br>
-
 ## 📊 GitHub Analytics
 
 <div align="center">
@@ -143,16 +116,16 @@ jobs:
         LinkedIn :https://www.linkedin.com/in/nayana-m-t-b3166338a**
        
 ### 🔥What Drives Me 
-**•🤖 AI-First Mindset** — Exploring how intelligent technology can solve real-world problems.
-**•💡 Builder's Mindset** — Turning creative ideas into practical projects and meaningful products.
-**•🌍 Social Impact** — Building technology that makes a positive difference in people's lives.
-**•🧩 Problem Solver** — Breaking complex problems into smaller, understandable solutions.
-**•🚀Continuous Growth** — Learning, experimenting, improving, and never stopping.
+**•🤖 AI-First Mindset** — Exploring how intelligent technology can solve real-world problems.<br>
+**•💡 Builder's Mindset** — Turning creative ideas into practical projects and meaningful products.<br>
+**•🌍 Social Impact** — Building technology that makes a positive difference in people's lives.<br>
+**•🧩 Problem Solver** — Breaking complex problems into smaller, understandable solutions.<br>
+**•🚀Continuous Growth** — Learning, experimenting, improving, and never stopping.<br>
 
 
-## 💜 "First, solve the problem. Then, write the code." 💜
+## 🩵 "Dream big, learn continuously, build fearlessly, and let your work create an impact." 🩵 
 
-## 🛠️ Tech Arsenal
+## 🛠️ Tech 
 <h3 align="left">Languages and Tools:</h3>
 <p align="left"> <a href="https://developer.android.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/android/android-original-wordmark.svg" alt="android" width="40" height="40"/> </a> <a href="https://www.arduino.cc/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/arduino-1.svg" alt="arduino" width="40" height="40"/> </a> <a href="https://aws.amazon.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="40" height="40"/> </a> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://expressjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/> </a> <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.adobe.com/in/products/illustrator.html" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/adobe_illustrator/adobe_illustrator-icon.svg" alt="illustrator" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://kotlinlang.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/kotlinlang/kotlinlang-icon.svg" alt="kotlin" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nextjs.org/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="nextjs" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/> </a> <a href="https://www.php.net" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="php" width="40" height="40"/> </a> <a href="https://postman.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://reactnative.dev/" target="_blank" rel="noreferrer"> <img src="https://reactnative.dev/img/header_logo.svg" alt="reactnative" width="40" height="40"/> </a> <a href="https://www.tensorflow.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" alt="tensorflow" width="40" height="40"/> </a> </p><br>
   <!-- <source media="(prefers-color-scheme: light)" srcset="light_mode.svg" /> -->
