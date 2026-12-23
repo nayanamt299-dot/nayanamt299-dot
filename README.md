@@ -58,12 +58,12 @@
        GitHub : https://github.com/nayanamt299-dot <br>
        LinkedIn :https://www.linkedin.com/in/nayana-m-t-b3166338a**
        
-<h2>🔥What Drives Me </h2>
-<p>•🤖 AI-First Mindset — Exploring how intelligent technology can solve real-world problems.</p><br>
-<p>•💡 Builder's Mindset — Turning creative ideas into practical projects and meaningful products.</p><br>
-<p>•🌍 Social Impact— Building technology that makes a positive difference in people's lives.</p><br>
-<p>•🧩 Problem Solver— Breaking complex problems into smaller, understandable solutions.</p><br>
-<p>•🚀Continuous Growth— Learning, experimenting, improving, and never stopping.</p><br>
+### 🔥What Drives Me 
+**•🤖 AI-First Mindset** — Exploring how intelligent technology can solve real-world problems<br>
+**•💡 Builder's Mindset** — Turning creative ideas into practical projects and meaningful products.<br>
+**•🌍 Social Impact** — Building technology that makes a positive difference in people's lives.<br>
+**•🧩 Problem Solver** — Breaking complex problems into smaller, understandable solutions.<br>
+**•🚀Continuous Growth** — Learning, experimenting, improving, and never stopping.<br>
 
 <h2 align="center">🩵 "Dream big, learn continuously, build fearlessly, and let your work create an impact." 🩵 </h2>
 <h3 align="left">Connect with me:</h3>
