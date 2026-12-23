@@ -1,23 +1,3 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="dark_mode.svg" />
-  <!-- <source media="(prefers-color-scheme: light)" srcset="light_mode.svg" /> -->
-  <source media="(prefers-color-scheme: light)" srcset="dark_mode.svg" />
-  <img alt="jeevandeep2's GitHub profile" src="dark_mode.svg" />
-</picture>
-<!-- ANIMATED HEADER -->
-
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=220&section=header&text=Nayana%20M T&fontSize=52&fontColor=023020&animation=fadeIn&fontAlignY=35&desc=%F0%9F%A4%96%20AI%20Engineer%20in%20Making%20%7C%20Building%20the%20Future%20with%20Intelligence&descAlignY=55&descSize=17"/>
-</div>
-
-<!-- TYPING ANIMATION -->
-<div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=24&duration=3000&pause=800&color=A78BFA&center=true&vCenter=true&width=900&height=60&lines=%F0%9F%91%8B+Hey%2C+There..!!+I'm+Nayana+MT;%F0%9F%A7%A0+Engineering+Intelligence+Empowering+Innovation+with AI;%F0%9F%A4%96+Building+AI+%26+Machine+Learning+Projects;%F0%9F%9A%80+Building+the+Future%2C+One+Commit+at+a+Time;%F0%9F%92%A1+Code+%E2%80%A2+Create+%E2%80%A2+Innovate+%E2%80%A2+Impact;%F0%9F%8E%AF+AI+%7C+ML+%7C+Information+Science+%7C+Exploring" alt="Typing SVG"/>
-</div>
-<!-- ANIMATED DIVIDER -->
-
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
-
 <!-- BADGES ROW -->
 
 <div align="center">
