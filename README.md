@@ -1,7 +1,7 @@
 
   <!-- ANIMATED HEADER -->
 
-<div align="center">
+<div>
   <img
     src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=220&section=header&text=Nayana%20M%20T&fontSize=55&fontColor=023020&animation=fadeIn&fontAlignY=35&desc=Information%20Science%20and%20Engineering%20%7C%20Exploring%20AI%20and%20Innovation&descAlignY=55&descSize=16"
     width="100%"
@@ -11,7 +11,7 @@
 
 <!-- TYPING ANIMATION -->
 
-<div align="center">
+<div>
   <img
     src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&duration=3000&pause=800&color=A78BFA&center=true&vCenter=true&width=950&height=100&lines=Hello%2C+World!+I%27m+Nayana+M+T;Information+Science+and+Engineering+Student;Exploring+Artificial+Intelligence+and+Machine+Learning;Turning+Data+into+Meaningful+Insights;Building+Innovative+Technology+Solutions;Learning+Algorithms+and+Problem+Solving;Exploring+Data+Science+and+Emerging+Technologies;Innovating+Today+for+a+Smarter+Tomorrow"
     alt="Nayana M T Typing Animation"/>
@@ -24,7 +24,7 @@
 <br>
 <!-- BADGES ROW -->
 
-<div align="center">
+<div>
   <img src="https://komarev.com/ghpvc/?username=Jeevandeep2&label=%F0%9F%91%80%20PROFILE%20VIEWS&color=8A2BE2&style=for-the-badge" alt="Profile Views"/>
   &nbsp;
 
